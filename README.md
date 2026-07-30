@@ -10,7 +10,10 @@
   <img src="https://cdn.simpleicons.org/googlecloud" width="40" />
 </p>
 
-<img
-  src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=pumulo-mufalali&layout=compact&theme=tokyonight"
-  alt="Top Languages"
-/>
+<p align="center">
+  <img
+    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=pumulo-mufalali&layout=compact&theme=tokyonight"
+    alt="Top Languages"
+    width="400"
+  />
+</p>
