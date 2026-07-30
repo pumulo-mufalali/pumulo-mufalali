@@ -11,6 +11,6 @@
 </p>
 
 <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=pumulo-mufalali&layout=compact&theme=tokyonight"
+  [src="https://github-readme-stats.vercel.app/api/top-langs/?username=pumulo-mufalali&layout=compact&theme=tokyonight"](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=pumulo-mufalali&layout=compact&theme=tokyonight)
   alt="Top Languages"
 />
