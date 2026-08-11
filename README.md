@@ -8,4 +8,5 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" />
   <img src="https://cdn.simpleicons.org/googlecloud" width="40" />
+  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-blue" />
 </p>
